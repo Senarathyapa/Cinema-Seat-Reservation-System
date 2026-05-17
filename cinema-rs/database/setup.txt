@@ -1,0 +1,3 @@
+1. make dtabase table as 'cinema_db'
+2. import 'cinema_db.sql' to database
+3. extract files to 'htdocs' in xamp file.

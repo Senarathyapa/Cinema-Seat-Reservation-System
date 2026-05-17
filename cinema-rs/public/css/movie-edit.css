@@ -1,0 +1,106 @@
+/* ===== Edit Movie Form ===== */
+.movie-form {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.movie-form label {
+    display: block;
+    font-weight: 600;
+    margin: 15px 0 5px;
+    color: #333;
+}
+
+.edit-poster {
+    display: block;
+    max-width: 200px;
+    margin: 10px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.movie-form input[type="text"],
+.movie-form input[type="time"],
+.movie-form input[type="file"] {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.movie-form input[type="file"] {
+    padding: 5px 0;
+}
+
+.movie-form .submit-btn {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #0d6efd;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.movie-form .submit-btn:hover {
+    background-color: #0056b3;
+}
+
+.error-msg {
+    color: #ff4d4f;
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.page-header h1 {
+    font-size: 24px;
+    color: #333;
+}
+
+.page-header .btn {
+    padding: 10px 20px;
+    background-color: #6c757d;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.page-header .btn:hover {
+    background-color: #495057;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .movie-form {
+        padding: 20px;
+        margin: 15px;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .page-header .btn {
+        width: 100%;
+        text-align: center;
+    }
+}

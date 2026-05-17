@@ -1,0 +1,113 @@
+.success-section {
+    padding: 80px 20px;
+    background: #f5f7fa;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.success-wrapper {
+    max-width: 520px;
+    margin: auto;
+    background: #fff;
+    padding: 40px 35px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    text-align: center;
+    animation: fadeUp 0.7s ease;
+}
+
+.icon-circle {
+    width: 85px;
+    height: 85px;
+    background: #4CAF50;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkmark {
+    font-size: 42px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.success-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.success-message {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.info-card {
+    background: #fafafa;
+    padding: 22px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border-left: 4px solid #0d6efd;
+}
+
+.info-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0d6efd;
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.label {
+    font-weight: 600;
+    color: #444;
+}
+
+.value {
+    font-weight: 500;
+    color: #111;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #0d6efd;
+    color: #fff;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #0b5ed7;
+}
+
+/* Animation */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .success-wrapper {
+        padding: 30px 20px;
+    }
+
+    .success-title {
+        font-size: 26px;
+    }
+}
